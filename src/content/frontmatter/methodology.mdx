@@ -22,7 +22,7 @@ The guides repo isn't one thing; it's three concentric artifacts at different or
 | Surface | What it is | Originality basis |
 |---|---|---|
 | **System design** | Scaffold contributions (PRs to `book-scaffold-astro` v3.6.0+), `.claude/skills/` authoring workflow, ADR-driven authoring discipline, per-guide architecture | Design ownership in ADRs — novel methodology |
-| **Per-guide capstones** | ADR-driven novel demonstrations — modeled on [`prompt-injection-detection-prototype`](https://github.com/brandon-behring/prompt-injection-detection-prototype) at lighter scale. Required for arc-relevant guides (prompt-injection, ai-engineering, llms, mlops); optional for the pilot (domain-pedagogy tier) | ADRs + executable artifact |
+| **Per-guide capstones** | ADR-driven novel demonstrations — modeled on [`prompt-injection-detection-prototype`](https://github.com/brandon-behring/prompt-injection-detection-prototype) at lighter scale. Required for the prompt-injection, ai-engineering, llms and mlops guides; optional for the pilot (domain-pedagogy tier) | ADRs + executable artifact |
 | **This methodology page** | Design doc + 5 dossier links + Claude Code workflow disclosure + comparative critique + scaffold-dogfooding lessons | Curated synthesis with original framing |
 
 Each artifact's `_meta.yml.spectrum` declaration is explicit. Content under `src/content/<guide>/` (per-guide chapters and their companion packages) is **AI-generated curation** — synthesis flowing through the system. The methodology page and the scaffold/skills system carry the "originality" weight; the content is what flows through them.
@@ -57,7 +57,7 @@ The canonical design rationale lives in [`docs/plans/active/2026-05-19_guides_de
 - **Dim 7 multi-paradigm presentation**: per-guide `paradigms` array declaration. v1.1 ships ONE pilot UDL variant chapter; blocked on scaffold v3.6.0+ multi-path support.
 - **LLM-as-coach commitment**: v1.1 interface design hooks; possible fourth portfolio surface (decide at pilot).
 - **Scaffold dependency**: `book-scaffold-astro` v3.5.0 `research-portfolio` preset consumed as-is; per-guide Zod schema extension in `src/content.config.ts`.
-- **Phase mapping**: 0a done; 0b (~4-6 wk); 1 (~10-12 wk, EOY 2026 MVP); 1.5 (~3-4 wk, Q1 2027 pilot capstone); 2 (~10-12 wk, Q1 2027 prompt-injection arc-bridge artifact).
+- **Phase mapping**: 0a done; 0b (~4-6 wk); 1 (~10-12 wk, EOY 2026 MVP); 1.5 (~3-4 wk, Q1 2027 pilot capstone); 2 (~10-12 wk, Q1 2027 prompt-injection artifact).
 
 The v0.2 doc was built across 6 rounds of clarifying questions; ~28 locked decisions. v0.1 was 1276 lines; the [comparative pedagogy critique](https://github.com/brandon-behring/interview_prep_series/blob/main/docs/plans/active/2026-05-19_guides_pedagogy_alt_perspectives.md) (384 lines) drove the round 1, 2, 4, and 6 deltas.
 
@@ -100,7 +100,7 @@ Per [ACM 2023](https://www.acm.org/publications/policies/frequently-asked-questi
 | Curated synthesis with original framing | This /methodology page (design doc + 5 dossiers + Claude Code workflow + comparative critique + scaffold-dogfooding lessons) | Original framing of synthesis |
 | AI-generated curation | Per-guide `content/` MDX + `companion/` packages | Synthesis flowing through the system |
 
-The honest distinction matters because the career-bridge framing (pitchable to Anthropic Fellows / Research Engineer / Alignment Science) depends on what's load-bearing. The system + capstones + methodology surfaces are load-bearing; the content alone is not.
+The system + capstones + methodology surfaces are load-bearing; the content alone is not.
 
 ## Scaffold-dogfooding retrospective
 
@@ -116,7 +116,7 @@ Phase 1 will accumulate more lessons and file them upstream. Many land as PRs fr
 
 This methodology page is **alpha v0.1**. The pilot guide and per-guide capstones land through Phase 1 + 1.5 + 2 (EOY 2026 — Q1 2027). v1.0 of this page lands after Phase 1 completes and the pilot is `validated`.
 
-The `_meta.yml.commitment: long-lived` declaration signals the maintenance bar: what ships stays maintained. If extrinsic motivation (Anthropic-arc) decays, honest re-classification (`long-lived` → `frozen`) is the escape hatch — not silent rot.
+The `_meta.yml.commitment: long-lived` declaration signals the maintenance bar: what ships stays maintained. If extrinsic motivation decays, honest re-classification (`long-lived` → `frozen`) is the escape hatch — not silent rot.
 
 ## Open questions (deferred to pilot)
 

@@ -16,6 +16,7 @@ import { guidesFamilyStyle } from './shared/styles/guides-family.js';
 
 export default await defineBookConfig({
   styles: [researchPortfolioStyle, guidesFamilyStyle],
+  subtitle: '',
   // site, routes.frontmatter, deploy all come from guidesFamilyStyle.
   //
   // Suppress the scaffold's auto-injected root landing so our custom
