@@ -15,10 +15,17 @@
 
 name = "guides-hub"
 compatibility_date = "2026-05-19"
+# With workers_dev off, the next deploy stops answering at
+# guides-hub.brandon-m-behring.workers.dev (a second copy of every page).
+# Preview addresses stay on, and are public, because Cloudflare's builds comment one on each pull request.
+workers_dev = false
+preview_urls = true
 main = "_worker.js"
 
 [assets]
 directory = "./dist"
+# A missing address is answered with dist/404.html instead of an empty page.
+not_found_handling = "404-page"
 binding = "ASSETS"
 # Run the Worker first only for the AI-engineering path; everything else serves the
 # hub's own static assets directly. The Worker (./_worker.js) proxies /ai-engineering/*

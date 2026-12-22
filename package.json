@@ -15,7 +15,7 @@
     "validate": "book-scaffold validate",
     "lint:research": "python3 scripts/research_lint.py",
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
+    "build": "astro build && pagefind --site dist --glob \"**/index.html\"",
     "preview": "astro preview"
   },
   "dependencies": {
