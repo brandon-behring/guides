@@ -54,6 +54,11 @@ The earlier failure mode ("Missing entry-point") is gone once `[assets]` is in w
 
 ## Step 2 — Verify the `.workers.dev` deploys
 
+**Since December 2026** both `wrangler.toml` files turn the `workers.dev` address off, and the log of a
+deploy no longer ends with it. Once the domain is bound, check the hub paths at
+`https://guides.brandon-behring.dev` and the guide paths under `/ai-engineering/`. The guide Worker's own
+root checks (the redirect of `/`, and `/chapters/`) run only under `wrangler dev`.
+
 URLs are `https://<name>.<account-subdomain>.workers.dev` (the dashboard shows the exact URL on
 each Worker's overview page).
 
