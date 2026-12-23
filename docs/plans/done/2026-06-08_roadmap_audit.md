@@ -30,7 +30,7 @@ almost entirely **documentation hygiene** (the written roadmap body lags the cor
 plan, already banner-flagged) plus **deliberately deferred** items.
 
 **No guide work has moved in 4 days.** The only recent ecosystem activity is in the
-*seed* repo (`interview_prep_series` — Starr volume edits + a research-refresh
+*seed* repo (`interview_prep_series` — volume edits + a research-refresh
 appendix), not in the series repos.
 
 ---
@@ -71,7 +71,7 @@ appendix), not in the series repos.
 1. **`2026-06-03` roadmap body is stale** (banner already redirects to the handoff): architecture (ONE repo, not 7), guide set (evals · llm-app-eng · production · craft-capstone · working-with-AI lead; fine-tuning/safety demoted; frontier-lab = cross-cutting track — **not** the §8 five-guide table), and §10 sequencing. **Still valid:** pedagogy/chapter-shape (§5), demo strategy (§6–6.1), dogfooding loop (§6.2), Evaluation worked example (§13), build-your-own companions (§14).
 2. **`2026-05-24` session handoff** still sits in `plans/active/` though superseded by the 06-04 handoff → belongs in `done/`.
 3. **Memory drift (minor):** `research_toolkit` is now **v2.6.0** (HEAD `0d733a1`); memory says v2.4.1. Otherwise the session-state + roadmap memories are accurate.
-4. **Seed inventory is uncommitted:** `interview_prep_series/docs/AI_ENG_SYSTEM_INVENTORY.md` — the doc the whole transform plan leans on — is **untracked** in that repo (alongside Starr-volume WIP). User's repo, user's call, but worth flagging since the plan references it as a fixture.
+4. **Seed inventory is uncommitted:** `interview_prep_series/docs/AI_ENG_SYSTEM_INVENTORY.md` — the doc the whole transform plan leans on — is **untracked** in that repo (alongside other WIP). User's repo, user's call, but worth flagging since the plan references it as a fixture.
 5. **Open content questions** (were unanswered because P1/P3 was descoped; now resolved by the decisions below): does "Evaluation" split? where does AI-assisted-coding live? frontier-lab = track or callout? final dimension set + priority.
 
 ---

@@ -13,7 +13,7 @@ Part of the **first move** of the AI-native series roadmap (`docs/plans/active/2
 
 ## Next — P1 · Reconcile vs. internal corpus (do NOT overwrite the P0 baseline)
 Triangulate the independent findings against `~/interview_prep_series`:
-- `docs/research/vol_anthropic_roles/` (audited, 182 claims) — frontier-lab hiring; expect strong overlap.
+- the frontier-lab hiring dossier under `docs/research/` (audited, 182 claims); expect strong overlap.
 - `docs/research/frontier_labs_comparison/` (shallow) — cross-lab.
 - `.claude/skills/ai-eng-sim.md` + `docs/practice/ai_eng_sim_calibration.yml` — the **4-dim rubric** + 24 calibration anchors.
 - Interview chapters: vol08 ch14-15, vol09 ch19-20, AIEC ch04/08.

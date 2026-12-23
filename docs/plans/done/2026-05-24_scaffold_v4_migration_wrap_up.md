@@ -42,7 +42,7 @@ Resolution: flipped both chapter frontmatters from `draft: true → false`. The 
 ### 3. Cross-repo `guidesFamilyStyle` sharing requires npm package
 The v4 migration recipe (`MIGRATION-v3-to-v4.md` §"Cross-book reuse") shows `import { guidesFamilyStyle } from '../shared/styles/...'` — assumes hub + pilot are in the same workspace. Our setup has them as separate Git repos.
 
-Resolution: hub repo owns the canonical `~/guides/shared/styles/guides-family.ts`; pilot inline-duplicates the same fields in its own `astro.config.mjs` with a TODO marker for the eventual npm-package extraction. Pattern is "real" (hub imports the canonical style); only the cross-repo reuse is deferred. When a 2nd guide arrives (probably `guides-prompt-injection` per Anthropic-arc fit), extract to `@brandon-behring/guides-shared-style` npm package.
+Resolution: hub repo owns the canonical `~/guides/shared/styles/guides-family.ts`; pilot inline-duplicates the same fields in its own `astro.config.mjs` with a TODO marker for the eventual npm-package extraction. Pattern is "real" (hub imports the canonical style); only the cross-repo reuse is deferred. When a 2nd guide arrives (probably `guides-prompt-injection`), extract to `@brandon-behring/guides-shared-style` npm package.
 
 ## Filed issues impact
 

@@ -54,7 +54,7 @@ separate guides** — confirming the §4 "core + how-to-localize" stance.
 - **On-ramps:** OpenAI Residency (6mo); **Anthropic Fellows** (4mo, stipend+compute, 25–50% convert) — far higher-yield
   than cold apply. **Prep horizon 6–12 months** (build public work), not "cram 4 weeks."
 - **vs product AI-eng:** publication/research-taste required; safety as first-order; smaller cohorts/higher bar; longer
-  take-homes; faster timelines (4–6 wk vs 6–12). **Note:** this duplicates internal `vol_anthropic_roles` (audited) +
+  take-homes; faster timelines (4–6 wk vs 6–12). **Note:** this duplicates the internal frontier-lab hiring dossier (audited) +
   `frontier_labs_comparison` — **triangulate in P1**, don't double-count.
 
 ## What this feeds

@@ -8,7 +8,7 @@ Rough size: ~6 sub-areas, ~40–70 web sources (market reports + interview-exper
 
 > **Methodology — INDEPENDENT-FIRST (binding for `/research-gather`).** The gather is a **blind web pass**, recorded
 > *before* any reconciliation against internal sources. Reconciliation against the internal corpus
-> (`~/interview_prep_series`: `vol_anthropic_roles` [audited], `frontier_labs_comparison`, the `/ai-eng-sim` 4-dim
+> (`~/interview_prep_series`: the frontier-lab hiring dossier [audited], `frontier_labs_comparison`, the `/ai-eng-sim` 4-dim
 > rubric + calibration anchors, interview chapters vol08 ch14-15 / vol09 ch19-20 / AIEC) is a **separate later phase**,
 > not part of the independent gather. Confidence-grade every claim (Official / Corroborated / Community / Inference).
 > **Output is company-agnostic:** aggregated common-core + industry-variation callouts; **no per-company prescriptions.**
