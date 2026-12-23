@@ -88,7 +88,7 @@ Most natural next unit. #63 unblocked + chapter rendering verified end-to-end. L
 5 dossiers in `docs/research/` were dir-only migrated (B/C condensed approach); each has a `MIGRATION.md` noting the deferral. Full upgrade per dossier: re-run `/research-gather` → upgrade to v2.2 schema → run `/agent-index` Attribute-First. ~2-3 sessions per dossier.
 
 ### (e) `guidesFamilyStyle` → npm package
-Currently canonical in hub repo + inline-duplicated in pilot. When 2nd guide ships (likely `guides-prompt-injection` per Anthropic-arc fit), extract to `@brandon-behring/guides-shared-style` npm package. Both consumers then import from npm. Until then, current setup works fine.
+Currently canonical in hub repo + inline-duplicated in pilot. When 2nd guide ships (likely `guides-prompt-injection`), extract to `@brandon-behring/guides-shared-style` npm package. Both consumers then import from npm. Until then, current setup works fine.
 
 ### (f) research_toolkit #10 + #11 — passive
 - **#10** HTML stub detection — affects depth-expansion when retrying JS-rendered pages (semanticscholar, projecteuclid). Workaround: use arxiv URL when both available.

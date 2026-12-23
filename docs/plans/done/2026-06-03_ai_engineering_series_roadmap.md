@@ -9,7 +9,7 @@
 
 **Status:** approved 2026-06-03 · **superseded 2026-06-10 — see banner above.**
 **Relationship to canonical design:** supplements design v0.3 (`docs/design/2026-05-23_design_v0.3.md`); the
-**company-agnostic, interview-prep-led, dual-use** positioning here supersedes v0.3's Anthropic-arc emphasis — a v0.4
+**company-agnostic, interview-prep-led, dual-use** positioning here supersedes v0.3's positioning — a v0.4
 design amendment to make that canonical is a recommended follow-up (not yet done).
 **Method caveat (honest):** this roadmap's first "independent-first" pass (§2) was partly anchored — the orchestrator had
 already absorbed the internal dossiers — so the demand-spine build (§9) re-runs the independent pass cleanly and records
@@ -96,7 +96,7 @@ far-transfer, rereading). **Refinements:**
 - **Company-agnostic = core + how-to-localize:** teach the common core (validated above), with explicit industry-
   variation callouts (frontier labs · big tech · marketplaces · fintech/risk · healthcare · enterprise). Per-company
   research is *input* (aggregated up); no per-company content ships. `interview_prep_series` stays a frozen seed/source.
-- **Supersedes** design v0.3's Anthropic-arc emphasis → recommend a v0.4 amendment (follow-up, not this deliverable).
+- **Supersedes** design v0.3's positioning → recommend a v0.4 amendment (follow-up, not this deliverable).
 
 ## 5 · Reconciled pedagogy → the chapter shape (drives structure)
 
@@ -225,7 +225,7 @@ public agnostic layer vs. the private targeted layer.
   interviewing.io, engineering blogs, recruiter/HM writeups, 2025–26 hiring & "state of AI" surveys, public failure
   post-mortems — *blind to the internal corpus*, findings **recorded before any reconciliation** (independence auditable).
   (A first pass exists — 94 sources — but redo blind + timestamp, since the orchestrator was anchored.)
-- **P1 · Reconcile vs. internal.** Triangulate against `vol_anthropic_roles` (audited, 182 claims),
+- **P1 · Reconcile vs. internal.** Triangulate against the frontier-lab hiring dossier (audited, 182 claims),
   `frontier_labs_comparison`, the `/ai-eng-sim` 4-dim rubric + 24 calibration anchors, and the interview chapters
   (vol08 ch14-15, vol09 ch19-20, AIEC). Log agreements **and** divergences explicitly.
 - **P2 · Net-new cross-lab/industry deepening.** Extend the shallow `frontier_labs_comparison` across OpenAI/DeepMind/Meta
@@ -284,7 +284,7 @@ creation · locking the guide set.
 ## 12 · Verification
 
 - Roadmap doc renders and is linked from `CLAUDE.md`.
-- Spot-check seed/substrate paths exist (`~/eval-toolkit`, `interview_prep_series/.../vol_anthropic_roles`, vol09 ch8,
+- Spot-check seed/substrate paths exist (`~/eval-toolkit`, the frontier-lab hiring dossier in `interview_prep_series`, vol09 ch8,
   `~/guides/src/.../lab/sampling*`, `~/Claude/research_eval_methodology`).
 - Demand spine: independent pass recorded *before* internal reconciliation (methodology auditable); claims confidence-
   graded; output company-agnostic (aggregated + industry callouts, no per-company prescriptions); passes `/freshness-audit`.
